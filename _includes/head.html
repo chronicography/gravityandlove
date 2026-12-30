@@ -1,0 +1,17 @@
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    if (localStorage.getItem('drawer') === 'open') {
+      document.documentElement.classList.add('drawer-open');
+    }
+  </script>
+  {%- seo title=false -%}
+  <meta name="robots" content="noindex, nofollow">
+  <title>{{ site.title | escape }}{% if page.title %} | {{ page.title | escape }}{% endif %}</title>
+  <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
+  <link rel="preload" as="font" type="font/woff2" href="{{ "/assets/anton.woff2" | relative_url }}" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="{{ "/assets/bricolage-grotesque.woff2" | relative_url }}" crossorigin>
+<link rel="icon" type="image/svg+xml" href="{{ "/assets/favicon.svg" | relative_url }}">
+</head>
